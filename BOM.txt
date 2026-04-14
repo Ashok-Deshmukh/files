@@ -1,15 +1,14 @@
-
 Timer Mechanism - Bill of Materials
 =====================================
 Ref  Part              Qty  Material     Dimensions (mm)
 ---  ----------------  ---  ----------   ---------------
 1    Back plate         1   Brass/Steel  40.0 OD x 5.0H
 2    Front plate        1   Brass/Steel  40.0 OD x 1.5H
-3    Main gear          1   Brass        33.0 tip dia, 42T, M0.75
-4    Pinion gear        1   Brass        13.5 tip dia, 16T, M0.75
+3    Main gear          1   Brass        33.0 tip dia, 42T, M0.75, 20° PA
+4    Pinion gear        1   Brass        13.5 tip dia, 16T, M0.75, 20° PA
 5    Contact piece      1   Brass        ~22 x 14 x 2.5
-6    Verge/pallet       1   Steel        10 x 4 x 3
-7    Hairspring          1   Spring steel 8.0 OD, 6 turns
+6    Verge/pallet       1   Steel        10 x 4 x 3, 15° pallet angle
+7    Hairspring         1   Spring steel 8.0 OD, 6 turns, 0.3mm wire
 8    Screw              4   Steel        2.4 head dia, 3.0L
 9    Pivot pin          3   Steel        1.2 dia, 4.0L
 10   Contact spring     1   Spring steel 3.0 OD, 5.0L
@@ -19,8 +18,8 @@ Gear module: 0.75mm (both gears must match for mesh).
 Gear ratio: 42:16 = 2.625:1
 
 Notes:
-- Tooth profiles are trapezoidal approximations, not true involute
+- Gear tooth profiles use true involute curves (20° pressure angle)
+- Contact piece outline uses smooth spline curves at transitions
+- Verge pallet faces angled at 15° from perpendicular (standard verge)
+- Hairspring is near-flat Archimedean spiral (minimal helical pitch for CAD)
 - Hole positions estimated within ~1mm accuracy
-- Contact piece outline is a polygon approximation
-- Hairspring has slight helical pitch (0.35mm/turn) for CAD stability;
-  real part is flat spiral
